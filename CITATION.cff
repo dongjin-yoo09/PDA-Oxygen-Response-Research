@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the original Bentley et al. experimental dataset as well as the secondary manuscript."
+title: "Oxygen-responsive transcriptional programs in human ductus arteriosus smooth muscle cells: Secondary analysis"
+authors:
+  - family-names: Yoo
+    given-names: Dongjin
+type: software
+date-released: 2026-12-21

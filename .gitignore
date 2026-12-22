@@ -1,0 +1,7 @@
+# Generated, local-only files
+__pycache__/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+results/permutation_recomputed_*.csv
+results/features_recomputed_*.csv
