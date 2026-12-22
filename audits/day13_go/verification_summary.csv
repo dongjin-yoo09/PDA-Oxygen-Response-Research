@@ -1,0 +1,3 @@
+Expression_Group,Database_Version,Server_Timestamp,Query_Symbols,Failed_Symbols,Mapped_Ensembl_IDs,Archived_Terms,Rerun_Terms,Archived_Terms_Retained,All_Three_Counts_Match,P_Within_2_Percent
+Higher in normoxia,e114_eg62_p19_9dc92ac8,2026-12-22T06:38:58.161499+00:00,126,23,102,34,153,34,34,1
+Higher in hypoxia,e114_eg62_p19_9dc92ac8,2026-12-22T06:39:02.642043+00:00,183,33,148,37,183,37,37,2
