@@ -1,0 +1,3 @@
+version,archived_rows,archived_unique_pairs,queried_edge_endpoint_ids,api_pairs,shared_pairs,shared_combined_scores_exact,shared_all_seven_channel_scores_exact,archived_high_pairs,api_high_pairs,high_shared,high_combined_scores_exact,api_high_nodes
+12.0,76,38,18,39,37,21,0,27,27,27,21,12
+12.5,76,38,18,38,38,38,38,27,27,27,27,12
