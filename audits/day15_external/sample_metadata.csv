@@ -1,0 +1,7 @@
+GSM,Matrix_Column,Cell_Type,Stimulus,Timepoint,Library_Strategy
+GSM4058570,HASMC.RNA.control.rep1,human aortic smooth muscle cells,Control,7 hours,RNA-Seq
+GSM4058571,HASMC.RNA.control.rep2,human aortic smooth muscle cells,Control,7 hours,RNA-Seq
+GSM4058572,HASMC.RNA.control.rep3,human aortic smooth muscle cells,Control,7 hours,RNA-Seq
+GSM4058573,HASMC.RNA.hypoxia_7h.rep1,human aortic smooth muscle cells,Hypoxia,7 hours,RNA-Seq
+GSM4058574,HASMC.RNA.hypoxia_7h.rep2,human aortic smooth muscle cells,Hypoxia,7 hours,RNA-Seq
+GSM4058575,HASMC.RNA.hypoxia_7h.rep3,human aortic smooth muscle cells,Hypoxia,7 hours,RNA-Seq

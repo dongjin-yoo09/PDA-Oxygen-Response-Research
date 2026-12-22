@@ -1,0 +1,5 @@
+Gene,Transcript,Control_Mean_absolute_difference,Hypoxia_Mean_absolute_difference,Mean_Difference_absolute_difference,Log2FC_absolute_difference,Welch_t_statistic_absolute_difference,P_value_absolute_difference,Adjusted_P_value_absolute_difference,All_Match_1e_10
+EGLN3,NM_022073,0.0,0.0,0.0,0.0,0.0,1.3877787807814457e-17,2.7755575615628914e-17,True
+HIF1A,NM_181054,0.0,0.0,0.0,0.0,0.0,2.7755575615628914e-17,5.551115123125783e-17,True
+APLN,NM_017413,0.0,0.0,0.0,0.0,0.0,6.938893903907228e-18,2.7755575615628914e-17,True
+PTGES,NM_004878,0.0,0.0,0.0,0.0,0.0,1.1102230246251565e-16,1.1102230246251565e-16,True
