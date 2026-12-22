@@ -1,0 +1,4 @@
+group,genes,gene_donor_comparisons,agree,opposite,tie,agreement_fraction,unanimous,at_least_9,at_least_8
+all,309,3090,2897,189,4,0.9375404530744337,168,267,303
+normoxia,126,1260,1146,112,2,0.9095238095238095,50,98,120
+hypoxia,183,1830,1751,77,2,0.9568306010928962,118,169,183

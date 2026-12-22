@@ -1,0 +1,7 @@
+gene,source_symbol,log2FoldChange,padj,reference_direction,agree,opposite,tie,UC2,UC3,UC4,UC6,UC8,UN2,UN5,UN18,UN28,UN30
+APLN,APLN,-1.80971642,0.003033728,hypoxia,10,0,0,agree,agree,agree,agree,agree,agree,agree,agree,agree,agree
+BMP4,BMP4,-1.874834446,0.007034424,hypoxia,10,0,0,agree,agree,agree,agree,agree,agree,agree,agree,agree,agree
+EGLN3,EGLN3,-3.577226735,2.61e-09,hypoxia,10,0,0,agree,agree,agree,agree,agree,agree,agree,agree,agree,agree
+HIF1A,HIF1A,1.730653108,8.47e-09,normoxia,10,0,0,agree,agree,agree,agree,agree,agree,agree,agree,agree,agree
+NDUFS2,NDUFS2,-0.510169901,0.013220112,hypoxia,8,2,0,agree,agree,opposite,agree,agree,opposite,agree,agree,agree,agree
+PTGES,PTGES,-1.492402961,0.003392018,hypoxia,10,0,0,agree,agree,agree,agree,agree,agree,agree,agree,agree,agree

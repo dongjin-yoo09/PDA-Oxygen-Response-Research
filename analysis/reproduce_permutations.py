@@ -1,6 +1,8 @@
 import sys, numpy as np, pandas as pd, time
 lo=int(sys.argv[1]) if len(sys.argv)>1 else 0
 hi=int(sys.argv[2]) if len(sys.argv)>2 else 1024
+if not (0 <= lo < hi <= 1024):
+    raise ValueError("Require 0 <= lo < hi <= 1024")
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import balanced_accuracy_score
@@ -53,6 +55,10 @@ feat=pd.DataFrame(feat);feat.to_csv(root / 'results' / f'features_recomputed_{lo
 comp=feat.merge(feature_arch,on=['Held_Out_Donor','Feature_Rank'],suffixes=('_rerun','_archive')) if len(feat)>0 else None
 print('ELIGIBLE',valid.sum(),'INELIGIBLE',(~valid).sum())
 print('feature matched',sum(comp.Gene_rerun==comp.Gene_archive),'/',len(comp),'max-t-diff',np.max(np.abs(comp.Absolute_Paired_T_rerun-comp.Absolute_Paired_T_archive))) if comp is not None else None
-print('all permutation match',result.Accuracy_Match.sum(),'/',len(result),'max BA difference',np.max(np.abs(result.Balanced_Accuracy_Rerun-result.Balanced_Accuracy_Archived)))
-print('exact extremes:',extremes,'p',len(extremes)/1024)
+print('same numerical IDs before donor-order alignment:',result.Accuracy_Match.sum(),'/',len(result))
+print('For donor-aligned comparisons, use audits/day8/reconcile_permutation_assignments.py')
+if lo == 0 and hi == 1024:
+    print('exact extremes:',extremes,'p',len(extremes)/1024)
+else:
+    print('Partial run: exact p-value is not computed.')
 print('elapsed',time.monotonic()-start)

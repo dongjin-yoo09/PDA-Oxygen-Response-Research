@@ -1,0 +1,61 @@
+{
+  "source_sha256": "05a8ec6653ac8171c6a9a61743c1a72671cff7c0412a5f3ae95f2524522982d1",
+  "matrix_git_blob": "df4481ab3f953fe182de00dd3cec68f4f7d60959",
+  "source_rows": 33121,
+  "source_columns": 27,
+  "matching_original_cells": 894267,
+  "all_positive_rows": 11679,
+  "noninteger_measurements": 298095,
+  "max_integer_residual": 0.00022740225540474057,
+  "max_relative_size_factor_difference": 4.82917705824093e-10,
+  "size_factor_range": [
+    0.889892951546547,
+    1.2485392075664732
+  ],
+  "baseMean_agree": 32920,
+  "baseMean_discrepant": 201,
+  "candidate_trimmed_mean_explanations": 201,
+  "candidate_minimum_replacement_counts": {
+    "1": 114,
+    "2": 84,
+    "3": 3
+  },
+  "screened_affected_genes": [
+    "MT1F",
+    "NETO2",
+    "XIST"
+  ],
+  "adjusted_p_below_005": 1485,
+  "archived_top5_feature_selections_on_flagged_rows": 0,
+  "identifier_status": {
+    "Original symbol unchanged": 33093,
+    "Updated using published mapping": 24,
+    "Ambiguous; requires identifier verification": 4
+  },
+  "directional_sensitivity": [
+    {
+      "group": "all_screened",
+      "genes": 309,
+      "agree": 2897,
+      "comparisons": 3090,
+      "agreement_fraction": 0.9375404530744337,
+      "unanimous": 168
+    },
+    {
+      "group": "exclude_baseMean_discrepancies",
+      "genes": 306,
+      "agree": 2873,
+      "comparisons": 3060,
+      "agreement_fraction": 0.9388888888888889,
+      "unanimous": 167
+    },
+    {
+      "group": "flagged_screened",
+      "genes": 3,
+      "agree": 24,
+      "comparisons": 30,
+      "agreement_fraction": 0.8,
+      "unanimous": 1
+    }
+  ]
+}

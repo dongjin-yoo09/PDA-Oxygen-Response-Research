@@ -1,0 +1,45 @@
+{
+  "matrix_git_blob": "df4481ab3f953fe182de00dd3cec68f4f7d60959",
+  "reimplementation_order": [
+    "UC2",
+    "UC3",
+    "UC4",
+    "UC6",
+    "UC8",
+    "UN2",
+    "UN5",
+    "UN18",
+    "UN28",
+    "UN30"
+  ],
+  "inferred_archived_order": [
+    "UC2",
+    "UC3",
+    "UC4",
+    "UC6",
+    "UC8",
+    "UN18",
+    "UN2",
+    "UN28",
+    "UN30",
+    "UN5"
+  ],
+  "unmapped_matches": 154,
+  "mapped_matches": 1024,
+  "candidates_passing_singleton_pair_constraints": 1,
+  "exact_mappings": 1,
+  "median": 0.5,
+  "perfect_assignments_archived": [
+    0,
+    191,
+    832,
+    1023
+  ],
+  "perfect_assignments_reimplementation": [
+    0,
+    191,
+    832,
+    1023
+  ],
+  "exact_p": 0.00390625
+}

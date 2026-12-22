@@ -1,0 +1,72 @@
+Expression_Group,Source,Term_ID,Term_Name,Adjusted_P_Value,Intersection_Size,Term_Size,Query_Size
+Higher in normoxia,GO:BP,GO:0006259,DNA metabolic process,3.5156967297533723e-09,25,998,95
+Higher in normoxia,GO:BP,GO:0006260,DNA replication,1.9118434444032958e-07,14,300,95
+Higher in normoxia,GO:BP,GO:0000278,mitotic cell cycle,6.154249811789796e-06,20,893,95
+Higher in normoxia,GO:BP,GO:0007049,cell cycle,3.49031625625294e-05,26,1668,95
+Higher in normoxia,GO:CC,GO:0005694,chromosome,7.141238220255194e-05,26,2010,96
+Higher in normoxia,GO:BP,GO:0044770,cell cycle phase transition,0.0002986785869203,14,534,95
+Higher in normoxia,GO:BP,GO:0000075,cell cycle checkpoint signaling,0.0004060373256995,9,186,95
+Higher in normoxia,GO:BP,GO:0007093,mitotic cell cycle checkpoint signaling,0.0004845359796917,8,137,95
+Higher in normoxia,GO:BP,GO:1903047,mitotic cell cycle process,0.0005448310334474,16,747,95
+Higher in normoxia,GO:BP,GO:0022402,cell cycle process,0.0005719159559851,21,1290,95
+Higher in normoxia,GO:BP,GO:0044772,mitotic cell cycle phase transition,0.0012018953574512,12,426,95
+Higher in normoxia,GO:BP,GO:0006310,DNA recombination,0.0012031514664071,11,348,95
+Higher in normoxia,GO:BP,GO:1901987,regulation of cell cycle phase transition,0.0013934356826859,12,432,95
+Higher in normoxia,GO:BP,GO:0006261,DNA-templated DNA replication,0.0017448849670701,8,162,95
+Higher in normoxia,GO:BP,GO:0006281,DNA repair,0.0018757159584528,14,622,95
+Higher in normoxia,GO:BP,GO:0006974,DNA damage response,0.0019814715327855,17,929,95
+Higher in normoxia,GO:BP,GO:1901991,negative regulation of mitotic cell cycle phase transition,0.0028661454491973,8,173,95
+Higher in normoxia,GO:CC,GO:0071162,CMG complex,0.0034849660586869,3,11,96
+Higher in normoxia,GO:BP,GO:0033554,cellular response to stress,0.0044112016130755,24,1856,95
+Higher in normoxia,GO:BP,GO:1901988,negative regulation of cell cycle phase transition,0.004670054866531,9,249,95
+Higher in normoxia,GO:MF,GO:0005515,protein binding,0.0049840391410533,87,15082,94
+Higher in normoxia,GO:BP,GO:1901990,regulation of mitotic cell cycle phase transition,0.0055162472669079,10,327,95
+Higher in normoxia,GO:CC,GO:0031261,DNA replication preinitiation complex,0.0060026840681984,3,13,96
+Higher in normoxia,GO:CC,GO:0005654,nucleoplasm,0.0090299519422117,36,4334,96
+Higher in normoxia,GO:BP,GO:0044281,small molecule metabolic process,0.0123215165158586,22,1694,95
+Higher in normoxia,GO:BP,GO:0033047,regulation of mitotic sister chromatid segregation,0.014191898032247,5,57,95
+Higher in normoxia,GO:BP,GO:0010948,negative regulation of cell cycle process,0.0161537826755368,9,290,95
+Higher in normoxia,GO:BP,GO:0045786,negative regulation of cell cycle,0.0180680711476574,10,374,95
+Higher in normoxia,GO:BP,GO:0045930,negative regulation of mitotic cell cycle,0.018853770844275,8,223,95
+Higher in normoxia,GO:BP,GO:0007346,regulation of mitotic cell cycle,0.0315329598065184,11,489,95
+Higher in normoxia,GO:CC,GO:0000776,kinetochore,0.03153454674929,6,175,96
+Higher in normoxia,GO:CC,GO:0005829,cytosol,0.0399184356575145,41,5607,96
+Higher in normoxia,GO:CC,GO:0000779,"condensed chromosome, centromeric region",0.0452883445236536,6,187,96
+Higher in normoxia,GO:BP,GO:0007095,mitotic G2 DNA damage checkpoint signaling,0.0495832408838958,4,36,95
+Higher in hypoxia,GO:BP,GO:0001666,response to hypoxia,2.941754305116441e-05,13,278,129
+Higher in hypoxia,GO:BP,GO:0036293,response to decreased oxygen levels,4.846513732205627e-05,13,290,129
+Higher in hypoxia,GO:BP,GO:0070482,response to oxygen levels,0.0001372697337418,13,317,129
+Higher in hypoxia,GO:BP,GO:0071294,cellular response to zinc ion,0.0004179499447807,5,23,129
+Higher in hypoxia,GO:BP,GO:0009628,response to abiotic stimulus,0.0004394292113812,23,1108,129
+Higher in hypoxia,GO:BP,GO:0005996,monosaccharide metabolic process,0.0007714411834279,11,252,129
+Higher in hypoxia,GO:BP,GO:0042592,homeostatic process,0.001569181724949,28,1677,129
+Higher in hypoxia,GO:BP,GO:0010273,detoxification of copper ion,0.002173075807338,4,14,129
+Higher in hypoxia,GO:BP,GO:1990169,stress response to copper ion,0.002173075807338,4,14,129
+Higher in hypoxia,GO:BP,GO:0005975,carbohydrate metabolic process,0.0029424315628186,15,557,129
+Higher in hypoxia,GO:BP,GO:0071456,cellular response to hypoxia,0.0031620730526491,8,135,129
+Higher in hypoxia,GO:BP,GO:0046688,response to copper ion,0.0032737853455442,5,34,129
+Higher in hypoxia,GO:BP,GO:0006950,response to stress,0.0040424126657565,47,3984,129
+Higher in hypoxia,GO:BP,GO:0036294,cellular response to decreased oxygen levels,0.0048686430375659,8,143,129
+Higher in hypoxia,GO:BP,GO:0097501,stress response to metal ion,0.0082160639892329,4,19,129
+Higher in hypoxia,GO:MF,GO:0005515,protein binding,0.0083417831427309,119,15082,133
+Higher in hypoxia,GO:BP,GO:0050896,response to stimulus,0.0088121333936276,81,9051,129
+Higher in hypoxia,GO:BP,GO:0048519,negative regulation of biological process,0.0105544754854744,59,5753,129
+Higher in hypoxia,GO:BP,GO:0071453,cellular response to oxygen levels,0.0106940329087527,8,159,129
+Higher in hypoxia,GO:BP,GO:0061687,detoxification of inorganic compound,0.0125661509994455,4,21,129
+Higher in hypoxia,GO:BP,GO:0070887,cellular response to chemical stimulus,0.0128159770443321,31,2199,129
+Higher in hypoxia,GO:BP,GO:0048731,system development,0.0131151932736745,46,4023,129
+Higher in hypoxia,GO:BP,GO:0048514,blood vessel morphogenesis,0.0135829496601844,15,632,129
+Higher in hypoxia,GO:BP,GO:0001568,blood vessel development,0.0171081359608194,16,727,129
+Higher in hypoxia,GO:BP,GO:0071276,cellular response to cadmium ion,0.0184156106202643,4,23,129
+Higher in hypoxia,GO:BP,GO:0071280,cellular response to copper ion,0.0184156106202643,4,23,129
+Higher in hypoxia,GO:BP,GO:0060976,coronary vasculature development,0.0188043389666566,5,48,129
+Higher in hypoxia,GO:BP,GO:0010043,response to zinc ion,0.0188043389666566,5,48,129
+Higher in hypoxia,GO:BP,GO:0007399,nervous system development,0.020423024313603,34,2597,129
+Higher in hypoxia,GO:BP,GO:0019318,hexose metabolic process,0.0207010134498493,9,229,129
+Higher in hypoxia,GO:BP,GO:0001944,vasculature development,0.0286217657673823,16,758,129
+Higher in hypoxia,GO:BP,GO:0048856,anatomical structure development,0.0319249794694123,59,5948,129
+Higher in hypoxia,GO:BP,GO:0072359,circulatory system development,0.0332918804633874,20,1135,129
+Higher in hypoxia,GO:CC,GO:0005911,cell-cell junction,0.0336564801317102,12,522,137
+Higher in hypoxia,GO:BP,GO:0016051,carbohydrate biosynthetic process,0.0362149187110404,8,188,129
+Higher in hypoxia,GO:BP,GO:0051239,regulation of multicellular organismal process,0.0403324320832041,36,2923,129
+Higher in hypoxia,GO:BP,GO:0061626,pharyngeal arch artery morphogenesis,0.0440611089784639,3,10,129

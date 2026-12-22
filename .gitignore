@@ -5,3 +5,6 @@ __pycache__/
 .ipynb_checkpoints/
 results/permutation_recomputed_*.csv
 results/features_recomputed_*.csv
+
+# Local reproducibility rerun outputs
+reproduction/

@@ -1,0 +1,4 @@
+group,genes,agree,comparisons,agreement_fraction,unanimous
+all_screened,309,2897,3090,0.9375404530744337,168
+exclude_baseMean_discrepancies,306,2873,3060,0.9388888888888889,167
+flagged_screened,3,24,30,0.8,1
